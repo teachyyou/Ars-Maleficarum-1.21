@@ -1,0 +1,11 @@
+{
+  "type": "ars_maleficarum:add_item",
+  "chance": 0.1,
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:blocks/short_grass"
+    }
+  ],
+  "item": "ars_maleficarum:sage_seeds"
+}

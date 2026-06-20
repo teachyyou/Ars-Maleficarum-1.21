@@ -1,0 +1,39 @@
+{
+  "name": "Marigold",
+  "icon": "ars_maleficarum:textures/item/marigold_flower.png",
+  "category": "ars_maleficarum:plants/herbs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Marigold, known for its bright yellow flowers, is one of the most beneficial medicinal herbs, whose properties have been used by healers since ancient times. $(br2)It is not demanding, so it can be grown on wet tilled soil like any other crop. Seeds can be found in the grass."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "text": "A fully matured marigold flower, ready for harvest.",
+      "multiblock": {
+        "mapping": {
+          "m": "ars_maleficarum:marigold_crop[age=3]",
+          "d": "minecraft:farmland[moisture=7]"
+        },
+        "pattern": [
+          [ "m" ],
+          [ "d" ],
+          [ "0" ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_maleficarum:marigold_flower",
+      "text": "The marigold flower is the most important component that this noble plant gives to the herbalist. $(br2)In its pristine or ground form, these flowers are used in the creation of various healing ointments, potions, and poultices."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Grinding",
+      "item": "ars_maleficarum:ground_marigold_flowers",
+      "text": "Marigold flowers can be ground using a $(l:tools/mortar)mortar$(), turning them into a pleasantly scented powder. $(br2)This powder is used by herbalists and alchemists to create healing remedies, poultices, and other products related to healing."
+    }
+  ],
+  "read_by_default": true
+}

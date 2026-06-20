@@ -1,0 +1,31 @@
+{
+  "name": "Witch's Hut",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/witch_hut.png",
+  "category": "ars_maleficarum:encyclopedia/witches",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Witches who left towns and villages gradually moved into forests and swamps, where they continued practicing magic hidden from curious and hostile outsiders. This period saw the emergence of the art of witchcraft, with an essential attribute being the solitary hut amidst forests or swamps. Many who have visited these witches describe their huts as larger inside than they appear from the outside."
+    },
+    {
+      "type": "ars_maleficarum:lore_image_page",
+      "border": true,
+      "text": "Some forest witches opted for additional security measures. In the East, it is said that many huts could move because they had legs (strangely, chicken legs).",
+      "image": "ars_maleficarum:textures/books/shadow_grimoire/lore/witch_hut.png"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Witch's Hut",
+      "text": "Even when towns ceased to be dangerous for witches, they did not return. Their magic thrived in swamps and forests, nourished by a constant connection to nature, remote and untouched by society. In these places, the power of witches is especially potent, and they are in no hurry to leave. If they must fight, they prefer to do so on their own turf."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Witch's Hut",
+      "border": true,
+      "text": "One can encounter such a remarkable hut in the swamps. Getting inside won't be easy.",
+      "images": ["ars_maleficarum:textures/books/shadow_grimoire/witch_hut.png"]
+    }
+  ],
+  "read_by_default": true
+}

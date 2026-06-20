@@ -1,0 +1,7 @@
+{
+  "name": "Odour Extracting",
+  "description": "This chapter of the grimoire is dedicated to odour extracting – one of the most crucial processes for creating new components that any advanced warlock must master. $(br2)The first thing a novice in this field needs to construct is a special $(l:odour_extracting/odour_extracting_furnace)odour extracting furnace$(). Further instructions are described in the corresponding paragraph.",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/odour_extracting.png",
+  "parent": "ars_maleficarum:extracting_and_brewing",
+  "sortnum": 0
+}

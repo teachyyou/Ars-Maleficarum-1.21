@@ -1,0 +1,19 @@
+{
+  "name": "Golden Chalk",
+  "icon": "ars_maleficarum:golden_chalk",
+  "category": "ars_maleficarum:extracting_and_brewing/brewing",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This chalk is not intended for inscribing ritual symbols or drawing pentagrams on the altar. It serves to form the heart of the ritual circle – the core element that underpins any ritual, channeling the flows of magic through the glyphs of other colors. In other words, few rituals can be performed without a golden-edged centerpiece."
+    },
+    {
+      "type": "ars_maleficarum:brewing_cauldron_recipe",
+      "title": "Creation",
+      "recipe": "ars_maleficarum:golden_chalk_in_brewing_cauldron",
+      "text": "Golden chalk, like any other, is created in a simple manner from ordinary white chalk."
+    }
+  ],
+  "read_by_default": true
+}

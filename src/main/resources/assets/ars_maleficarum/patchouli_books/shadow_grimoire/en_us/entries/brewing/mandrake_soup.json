@@ -1,0 +1,19 @@
+{
+  "name": "Mandrake Stew",
+  "icon": "ars_maleficarum:mandrake_soup",
+  "category": "ars_maleficarum:extracting_and_brewing/brewing",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sometimes one craves something mad, something that tears and carries away far beyond. Mandrake and Pufferfish Stew is a wild dish, plunging the consumer into a true whirlpool of thoughts and feelings. For several minutes, the head spins, but the body is fortified, and the blood races through the veins. The stew dizzies the mind and significantly enhances resistance to damage."
+    },
+    {
+      "type": "ars_maleficarum:brewing_cauldron_recipe",
+      "title": "Creation",
+      "recipe": "ars_maleficarum:mandrake_soup_in_brewing_cauldron",
+      "text": "Mandrake Stew is the main delicacy for warriors who honor the berserker's combat art before the upcoming battle."
+    }
+  ],
+  "read_by_default": true
+}

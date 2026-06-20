@@ -1,0 +1,13 @@
+{
+  "name": "Ash",
+  "icon": "ars_maleficarum:ash",
+  "category": "ars_maleficarum:components",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wood ash, or simply ash, is a substance formed by burning various plant components in an evaporation furnace. Ash has several uses; it is often employed in rituals and is a crucial component in the creation of chalk, used to draw the very circles for those rituals."
+    }
+  ],
+  "read_by_default": true
+}

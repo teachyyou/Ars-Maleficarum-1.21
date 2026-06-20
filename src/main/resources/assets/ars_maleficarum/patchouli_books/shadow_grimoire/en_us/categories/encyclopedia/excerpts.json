@@ -1,0 +1,7 @@
+{
+  "name": "Various Excerpts",
+  "description": "This section compiles a multitude of scattered notes on entirely different topics - from ancient legends shedding light on various phenomena encountered by practitioners, to excerpts from educational volumes on completely diverse subjects. Strongly recommended for reading to form a comprehensive understanding of the world, nature of magic, and more.",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/excerpts.png",
+  "parent": "ars_maleficarum:encyclopedia",
+  "sortnum": 3
+}

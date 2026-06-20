@@ -1,0 +1,7 @@
+{
+  "name": "Witches",
+  "description": "Witches, masters of the arts chronicled in this grimoire, are themselves a fascinating subject of study. Of course, nothing can replace direct interaction with them - every practitioner can learn something new firsthand. This section gathers all the information that can aid in research, serving as a brief guide to the high society of witches and warlocks.",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/witches.png",
+  "parent": "ars_maleficarum:encyclopedia",
+  "sortnum": 0
+}

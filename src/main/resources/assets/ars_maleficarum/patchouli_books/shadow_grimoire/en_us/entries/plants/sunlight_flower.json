@@ -1,0 +1,19 @@
+{
+  "name": "Sunlight Flower",
+  "icon": "ars_maleficarum:textures/block/sunlight_flower_stage_6.png",
+  "category": "ars_maleficarum:plants/flowers",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Sunlight Flower is a truly remarkable plant, endowed with a range of unique properties. Not only does its blossom emit light, but its petals are also essential in certain specific recipes. This tall flower grows under the open sky and only during the day. $(br2)Its rare seeds can be found in $(6)deserts$(), which were once home to thousands of these flowers."
+    },
+    {
+      "type": "patchouli:image",
+      "text": "The magnificent beauty of the Sunlight Flower, nourished by the energy of the sun.",
+      "border": true,
+      "images": ["ars_maleficarum:textures/books/shadow_grimoire/sunlight_flower.png"]
+    }
+  ],
+  "read_by_default": true
+}

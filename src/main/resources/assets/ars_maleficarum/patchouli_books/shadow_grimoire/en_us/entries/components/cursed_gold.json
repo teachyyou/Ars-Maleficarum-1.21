@@ -1,0 +1,19 @@
+{
+  "name": "Cursed Gold",
+  "icon": "ars_maleficarum:cursed_gold_chunk",
+  "category": "ars_maleficarum:components",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Long ago, the gold veins lying deep within the Earth were struck by a powerful curse. According to legend, a mighty druid, who had lost his son to human greed and avarice, sought revenge and, sacrificing himself, cast a vile curse that would bring terrible suffering to those who touched the bewitched gold. Centuries passed, the curse was lifted, but many metal deposits remained forever tainted."
+    },
+    {
+      "type": "patchouli:image",
+      "text": "Deep and infernal deposits of cursed gold, easily mined with a pickaxe.",
+      "border": true,
+      "images": ["ars_maleficarum:textures/books/shadow_grimoire/cursed_gold.png","ars_maleficarum:textures/books/shadow_grimoire/cursed_gold_nether.png"]
+    }
+  ],
+  "read_by_default": true
+}

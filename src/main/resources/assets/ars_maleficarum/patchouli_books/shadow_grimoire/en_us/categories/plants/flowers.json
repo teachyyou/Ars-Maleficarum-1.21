@@ -1,0 +1,7 @@
+{
+  "name": "Flowers",
+  "description": "In this section, you will find a list of flowers with special properties that can be used and cultivated by witches for various purposes. $(br2)$(l)Even among swamps, beauty can be found – everyone deserves a moment to savor the sweet contemplation of flowers.$()",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/flowers.png",
+  "parent": "ars_maleficarum:plants",
+  "sortnum": 2
+}

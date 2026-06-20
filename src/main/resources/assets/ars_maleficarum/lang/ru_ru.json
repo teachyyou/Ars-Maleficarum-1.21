@@ -1,0 +1,238 @@
+{
+
+  "creativetab.ars_maleficarum.main_tab": "Ars Maleficarum",
+  "creativetab.ars_maleficarum.ingredients_tab": "Ars Maleficarum - Ингредиенты",
+
+  "entity.ars_maleficarum.gluttony_demon": "Демон Чревоугодия",
+  "item.ars_maleficarum.gluttony_demon_spawn_egg": "Яйцо призыва Демона Чревоугодия",
+  "item.ars_maleficarum.sage_flower": "Цветок шалфея",
+  "item.ars_maleficarum.marigold_flower": "Цветок календулы",
+  "item.ars_maleficarum.sage_seeds": "Семена шалфея",
+  "item.ars_maleficarum.sage_leaf": "Листья шалфея",
+  "block.ars_maleficarum.sage_crop": "Побеги шалфея",
+  "item.ars_maleficarum.marigold_seeds": "Семена календулы",
+  "block.ars_maleficarum.marigold_crop": "Побеги календулы",
+  "block.ars_maleficarum.cursed_gold_block": "Блок проклятого золота",
+  "block.ars_maleficarum.silver_block": "Блок серебра",
+  "block.ars_maleficarum.site_of_summoning_core_block": "Монолит призыва",
+  "block.ars_maleficarum.cursed_gold_ore_block": "Руда проклятого золота",
+  "block.ars_maleficarum.silver_ore_block": "Серебряная руда",
+  "block.ars_maleficarum.silver_deepslate_ore_block": "Глубинный сланец с серебром",
+  "block.ars_maleficarum.cursed_gold_deepslate_ore_block": "Глубинный сланец с проклятым золотом",
+  "block.ars_maleficarum.cursed_gold_nether_ore_block": "Адская руда проклятого золота",
+  "item.ars_maleficarum.silver_chunk": "Рудное серебро",
+  "item.ars_maleficarum.cursed_gold_chunk": "Рудное проклятое золото",
+  "item.ars_maleficarum.cursed_gold": "Слиток проклятого золота",
+  "item.ars_maleficarum.silver": "Серебряный слиток",
+  "item.ars_maleficarum.cursed_gold_nugget": "Самородок проклятого золота",
+  "item.ars_maleficarum.silver_nugget": "Серебряный самородок",
+  "item.ars_maleficarum.mandrake_spawn_egg": "Яйцо призыва мандрагоры",
+  "sounds.ars_maleficarum.mushroom_cut": "Срезание гриба",
+  "sounds.ars_maleficarum.mandrake_scream": "Мандрагора кричит",
+  "sounds.ars_maleficarum.mandrake_death": "Мандрагора погибает",
+  "sounds.ars_maleficarum.mandrake_spawn": "Мандрагора проснулась",
+
+  "entity.ars_maleficarum.mandrake": "Корень мандрагоры",
+
+  "block.ars_maleficarum.rowan_log": "Рябиновая древесина",
+  "block.ars_maleficarum.rowan_planks": "Рябиновые доски",
+  "block.ars_maleficarum.rowan_wood": "Рябина",
+  "block.ars_maleficarum.stripped_rowan_log": "Обтёсанная рябиновая древесина",
+  "block.ars_maleficarum.stripped_rowan_wood": "Обтёсанная рябина",
+  "block.ars_maleficarum.rowan_leaves": "Рябиновые листья",
+  "block.ars_maleficarum.rowan_berries_leaves": "Рябиновые листья",
+  "block.ars_maleficarum.rowan_sapling": "Саженец рябины",
+  "item.ars_maleficarum.rowan_berries": "Ягоды рябины",
+  "item.ars_maleficarum.rowan_bark": "Рябиновая кора",
+  "block.ars_maleficarum.rowan_stairs": "Ступеньки из рябины",
+  "block.ars_maleficarum.rowan_slab": "Полублок из рябины",
+  "block.ars_maleficarum.rowan_fence": "Забор из рябины",
+  "block.ars_maleficarum.rowan_fence_gate": "Ворота из рябины",
+  "Gluttony_Demon_Bar": "Демон Чревоугодия",
+
+  "block.ars_maleficarum.nameless_tree_log": "Древесина Безымянного древа",
+  "block.ars_maleficarum.nameless_tree_planks": "Доски из Безымянного древа",
+  "block.ars_maleficarum.nameless_tree_wood": "Безымянное древо",
+  "block.ars_maleficarum.nameless_tree_leaves": "Листья Безымянного древа",
+  "block.ars_maleficarum.nameless_tree_sapling": "Саженец Безымянного древа",
+  "block.ars_maleficarum.nameless_tree_stairs": "Ступеньки из безымянного дерева",
+  "block.ars_maleficarum.nameless_tree_slab": "Полублок из безымянного дерева",
+  "block.ars_maleficarum.nameless_tree_fence": "Забор из безымянного дерева",
+  "block.ars_maleficarum.nameless_tree_fence_gate": "Ворота из безымянного дерева",
+
+  "block.ars_maleficarum.kramer_sapling": "Саженец древа Крамера",
+  "block.ars_maleficarum.kramer_tree_log": "Древесина древа Крамера",
+  "block.ars_maleficarum.kramer_tree_wood": "Древо Крамера",
+  "block.ars_maleficarum.kramer_tree_planks": "Доски из древа Крамера",
+  "block.ars_maleficarum.kramer_tree_leaves": "Листья древа Крамера",
+
+  "item.ars_maleficarum.flint_knife": "Примитивный ножик",
+
+  "item.ars_maleficarum.salt": "Соль",
+  "item.ars_maleficarum.stone_mortar": "Каменная ступка",
+  "item.ars_maleficarum.stone_mortar_and_pestle": "Каменная ступка и пестик",
+  "item.ars_maleficarum.stone_pestle": "Каменный пестик",
+  "item.ars_maleficarum.wooden_mortar_and_pestle": "Деревянная ступка и пестик",
+  "item.ars_maleficarum.swamp_rotfiend_ingredient_item": "Болотный Гнилец",
+
+  "odour_extracting_furnace_crafts": "Печь выпаривания ароматов",
+  "infusing_altar_crafts": "Алтарь наполнения",
+
+  "Odour_Extracting_Furnace_DisplayName": "Печь выпаривания ароматов",
+  "block.ars_maleficarum.odour_extracting_furnace": "Печь выпаривания ароматов",
+
+  "Infusing_Altar_DisplayName": "Алтарь наполнения",
+  "block.ars_maleficarum.infusing_altar": "Алтарь наполнения",
+
+  "item.ars_maleficarum.wooden_figure": "Деревянная фигурка",
+  "item.ars_maleficarum.poppet": "Кукла",
+
+  "item.ars_maleficarum.cat_figure": "Деревянная фигурка кошки",
+  "block.ars_maleficarum.wooden_cat_figure": "Деревянная фигурка кошки",
+
+  "item.ars_maleficarum.bat_wing": "Крыло летучей мыши",
+  "block.ars_maleficarum.salt_block": "Блок соли",
+
+  "item.ars_maleficarum.dead_tree_bark": "Кора сухого дерева",
+  "item.ars_maleficarum.dead_tree_larva": "Мёртвая древесная личинка",
+  "item.ars_maleficarum.fermented_tree_larva": "Маринованная древесная личинка",
+  "item.ars_maleficarum.tree_larva": "Древесная личинка",
+  "block.ars_maleficarum.dead_tree_log": "Блок сухого дерева",
+
+  "item.ars_maleficarum.silver_dagger": "Серебряный стилет",
+
+  "block.ars_maleficarum.dead_tree_sapling": "Саженец сухого дерева",
+
+  "block.ars_maleficarum.sunlight_flower_crop": "Цветок Солнечного Света",
+  "block.ars_maleficarum.moonlight_flower_crop": "Цветок Лунного Света",
+
+  "item.ars_maleficarum.sunlight_flower_seeds": "Семена Солнечного Света",
+  "item.ars_maleficarum.moonlight_flower_seeds": "Семена Лунного Света",
+
+  "item.ars_maleficarum.sunlight_flower": "Цветок Солнечного Света",
+  "item.ars_maleficarum.moonlight_flower": "Цветы Лунного Света",
+
+  "item.ars_maleficarum.nameless_charcoal": "Безымянный древесный уголь",
+
+  "item.ars_maleficarum.empty_vial": "Пустой флакон",
+
+  "item.ars_maleficarum.smell_of_home": "Запах дома",
+  "item.ars_maleficarum.ring_of_morning_dew": "Звон утренней росы",
+  "item.ars_maleficarum.coniferous_oil": "Хвойное масло",
+  "item.ars_maleficarum.tropical_monsoon": "Тропический муссон",
+  "item.ars_maleficarum.petrichor": "Петрикор",
+  "item.ars_maleficarum.wasteland_wind": "Ветер пустоши",
+  "item.ars_maleficarum.absolute_order": "Абсолютный порядок",
+  "item.ars_maleficarum.scent_of_uncertainty": "Аромат неоднозначности",
+  "item.ars_maleficarum.whiff_of_time": "Дуновение времени",
+  "item.ars_maleficarum.cherry_etude": "Вишнёвый этюд",
+  "item.ars_maleficarum.soaring_lightness": "Парящая лёгкость",
+  "item.ars_maleficarum.stink_of_swamp": "Болотный смрад",
+  "item.ars_maleficarum.desert_spirit": "Пустынный дух",
+  "item.ars_maleficarum.sweet_dream": "Сладостный сон",
+  "item.ars_maleficarum.tune_of_harmony": "Мелодия согласия",
+
+  "item.ars_maleficarum.ground_sage_flowers": "Измельченные цветы шалфея",
+  "item.ars_maleficarum.ground_marigold_flowers": "Измельченные цветы календулы",
+
+  "item.ars_maleficarum.ash": "Пепел",
+
+  "item.ars_maleficarum.mandrake_root": "Корень мандрагоры",
+  "item.ars_maleficarum.mandrake_seed": "Семя мандрагоры",
+  "block.ars_maleficarum.mandrake_crop": "Побеги мандрагоры",
+
+  "block.ars_maleficarum.chandelier": "Канделябр",
+  "block.ars_maleficarum.skull_on_a_stick": "Насаженный на ветку череп",
+  "block.ars_maleficarum.crystal_ball": "Хрустальный шар",
+
+  "block.ars_maleficarum.white_chalk_symbol": "Белое начертание",
+  "block.ars_maleficarum.green_chalk_symbol": "Зелёное начертание",
+  "block.ars_maleficarum.crimson_chalk_symbol": "Адское начертание",
+  "block.ars_maleficarum.chalk_symbol": "Начертание",
+  "block.ars_maleficarum.ritual_circle_core": "Центр ритуального круга",
+
+  "item.ars_maleficarum.dry_wood": "Сухая древесина",
+  "item.ars_maleficarum.inert_poison_staff": "Инертная ветвь",
+  "item.ars_maleficarum.poison_staff": "Трость Флемет",
+
+  "item.ars_maleficarum.inert_fire_staff": "Инертная ветвь Древа Крамера",
+  "item.ars_maleficarum.fire_staff": "Факел Крамера",
+  "block.ars_maleficarum.custom_fire": "Очищающее пламя",
+
+  "item.ars_maleficarum.white_chalk": "Белый мел",
+  "item.ars_maleficarum.green_chalk": "Зелёный мел",
+  "item.ars_maleficarum.golden_chalk": "Золотистый мел",
+  "item.ars_maleficarum.crimson_chalk": "Красный мел",
+  "item.ars_maleficarum.black_chalk": "Чёрный мел",
+  "item.ars_maleficarum.chalk_brush": "Щётка",
+  "item.ars_maleficarum.white_circle_core_drawing_kit": "Набор для рисования: БЕЛЫЙ",
+  "item.ars_maleficarum.green_circle_core_drawing_kit": "Набор для рисования: ЗЕЛЕНЫЙ",
+  "item.ars_maleficarum.crimson_circle_core_drawing_kit": "Набор для рисования: КРАСНЫЙ",
+
+  "ritual.rite_interrupt_by_components": "Ритуал был прерван из-за отсутствия необходимых компонентов!",
+
+  "ritual.ars_maleficarum.rite_of": "Ритуал ",
+  "ritual.ars_maleficarum.small_demonic_imprisonment": "Демонического заточения",
+  "ritual.ars_maleficarum.medium_demonic_imprisonment": "Демонического заточения",
+  "ritual.ars_maleficarum.large_demonic_imprisonment": "Демонического заточения",
+  "ritual.ars_maleficarum.rising_sun": "Восходящего Солнца",
+  "ritual.ars_maleficarum.setting_sun": "Заходящего Солнца",
+  "ritual.ars_maleficarum.poison_staff_creation": "Пробуждения силы",
+  "ritual.ars_maleficarum.poison_staff_repair_larva": "Восстановления силы",
+  "ritual.ars_maleficarum.poison_staff_repair": "Восстановления силы",
+  "ritual.ars_maleficarum.grass_block_creation": "Природного пробуждения",
+  "ritual.ars_maleficarum.rite_of_moonlight": "Лунного Света",
+  "ritual.ars_maleficarum.forgotten_name_awakening": "Наречения имени",
+  "ritual.ars_maleficarum.abyssal_feast": "Адского пиршества",
+  "ritual.ars_maleficarum.kramer_torch_creation": "Зажжения факела",
+  "ritual.ars_maleficarum.weak_empowering": "Усиления",
+  "ritual.ars_maleficarum.weak_swiftness": "Ускорения",
+  "ritual.ars_maleficarum.great_empowering": "Усиления",
+  "ritual.ars_maleficarum.great_swiftness": "Ускорения",
+
+  "block.ars_maleficarum.brewing_cauldron": "Варочный котёл",
+
+  "item.ars_maleficarum.wet_enchanted_leather": "Влажная зачарованная кожа",
+  "item.ars_maleficarum.dried_enchanted_leather": "Высушенная зачарованная кожа",
+  "item.ars_maleficarum.simple_witch_hat": "Простая шляпа",
+
+  "book.shadow_grimoire.name": "Гримуар теней",
+  "book.shadow_grimoire.landing_text": "$(bold)Введение$()$(br)Ведьмовство - одно из самых древних искусств, сочетающее в себе многие разделы, от травоведения до демонологии. Этот гримуар - собрание знаний и источник новых открытий, шаг за шагом приведущий жаждущего знаний к невероятному могуществу.",
+
+  "book.shadow_grimoire.dimension.nether": "Требование: Нижний Мир",
+  "book.shadow_grimoire.dimension.overworld": "Требование: Верхний Мир",
+  "book.shadow_grimoire.dimension.any": "Требование: Где угодно",
+  "book.shadow_grimoire.dimension.end": "Требование: Край",
+
+  "book.shadow_grimoire.cauldron.order": "Данный рецепт упорядочен",
+
+  "item.ars_maleficarum.exhausted_swallow": "Уставшая Ласточка",
+  "item.ars_maleficarum.spurious_thunderbolt": "Палёный Гром",
+  "item.ars_maleficarum.magmacube_gall": "Желчь Магмового Куба",
+
+  "item.ars_maleficarum.golden_carrot_soup": "Суп из золотой морковки",
+  "item.ars_maleficarum.mandrake_soup": "Рагу из мандрагоры",
+  "item.ars_maleficarum.rowan_compote": "Рябиновый компот",
+
+  "entity.ars_maleficarum.hermit_witch": "Ведьма-отшельница",
+  "item.ars_maleficarum.hermit_witch_spawn_egg": "Яйцо призыва Ведьмы-отшельницы",
+
+  "sounds.ars_maleficarum.gluttony_demon_spawn": "Демон Чревоугодия призван",
+  "sounds.ars_maleficarum.gluttony_demon_died": "Демон Чревоугодия погибает",
+  "sounds.ars_maleficarum.gluttony_demon_hurt": "Демон Чревоугодия ранен",
+  "sounds.ars_maleficarum.gluttony_demon_laugh": "Демон Чревоугодия смеётся",
+
+  "sounds.ars_maleficarum.cauldron_add_logs": "Подброшены дрова под котёл",
+  "sounds.ars_maleficarum.chalk_use": "Использован мел",
+  "sounds.ars_maleficarum.cauldron_boil": "Вода в котле кипит",
+  "sounds.ars_maleficarum.mystic_whispering": "Таинственный шёпот",
+  "sounds.ars_maleficarum.brush_use": "Использована щётка",
+
+  "sounds.ars_maleficarum.fire_staff_radius_attack": "Призвано кольцо огня",
+
+  "sounds.ars_maleficarum.hermit_witch_attack": "Ведьма-отшельница атакует",
+  "sounds.ars_maleficarum.hermit_witch_died": "Ведьма-отшельница погибает",
+  "sounds.ars_maleficarum.hermit_witch_hurt": "Ведьма-отшельница ранена",
+  "sounds.ars_maleficarum.hermit_witch_laugh": "Ведьма-отшельница смеётся",
+  "sounds.ars_maleficarum.hermit_witch_trade": "Ведьма-отшельница торгует"
+}

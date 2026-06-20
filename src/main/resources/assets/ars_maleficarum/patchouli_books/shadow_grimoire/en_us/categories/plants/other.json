@@ -1,0 +1,7 @@
+{
+  "name": "Other",
+  "description": "These pages of the grimoire are dedicated to those fascinating plants that do not fall into any specific category. $(br2)$(l)It is quite possible that this is precisely why they are of considerable interest. Every system must have elements that defy classification.$()",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/other_plants.png",
+  "parent": "ars_maleficarum:plants",
+  "sortnum": 3
+}

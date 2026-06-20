@@ -1,0 +1,20 @@
+{
+  "name": "Mandrake",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/mandrake.png",
+  "category": "ars_maleficarum:encyclopedia/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Mandrake is a unique creation that can be considered half-plant and half-humanoid. As the mandrake matures, its root increasingly resembles a small human figure - perhaps this is how magic, once embedded in this plant, has altered its form. When attempting to extract the root from the ground, if not handled carefully enough, it will awaken, uproot itself, and attempt to flee. Capturing this escapee is no easy task, considering the piercing scream emitted by the root as it panics, trying to evade the persistent herbalist."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_maleficarum:mandrake",
+      "rotate": true,
+      "scale": 1.5,
+      "offset": -0.1,
+      "text": "The Mandrake root, extracted from the ground and, evidently, not too pleased with this circumstance."
+    }
+  ],
+  "read_by_default": true
+}

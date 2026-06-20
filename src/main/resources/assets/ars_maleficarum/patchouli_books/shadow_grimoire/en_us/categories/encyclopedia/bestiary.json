@@ -1,0 +1,7 @@
+{
+  "name": "Bestiary",
+  "description": "The world is inhabited by a multitude of fascinating creatures. Many of them are manifestations of magic, and they are the primary focus of this section. Of course, non-magical creatures are also often useful - knowledge about them provides undeniable advantages, so they too are included in the bestiary.",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/bestiary.png",
+  "parent": "ars_maleficarum:encyclopedia",
+  "sortnum": 2
+}

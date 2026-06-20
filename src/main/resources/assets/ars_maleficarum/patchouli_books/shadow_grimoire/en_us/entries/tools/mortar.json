@@ -1,0 +1,31 @@
+{
+  "name": "Mortar and Pestle",
+  "icon": "ars_maleficarum:stone_mortar_and_pestle",
+  "category": "ars_maleficarum:tools",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Herbalists typically do not recommend using herbs in their raw form in recipes. Most often, they need to be dried or ground. For the latter, a mortar and pestle serves as a simple yet crucial tool for any herbalist. With it, herbs can be ground, allowing them to more willingly impart their magical properties to the recipe."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:wooden_mortar_and_pestle_craft",
+      "title": "Crafting",
+      "text": "The wooden mortar and pestle - a reliable and essential tool on the workbench of any herbalist. $(br2)Of course, there exists a more durable version made of stone. More on that on next pages."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:stone_mortar_and_pestle_craft",
+      "title": "Crafting",
+      "text": "The stone mortar and pestle - a sturdier counterpart to the wooden version, ensuring longevity and thus strongly recommended for use."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_maleficarum:stone_mortar",
+      "recipe2": "ars_maleficarum:stone_pestle",
+      "title": "Crafting"
+    }
+  ],
+  "read_by_default": true
+}

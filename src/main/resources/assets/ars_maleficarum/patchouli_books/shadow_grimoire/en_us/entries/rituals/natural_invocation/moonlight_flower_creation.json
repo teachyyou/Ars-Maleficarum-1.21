@@ -1,0 +1,20 @@
+{
+  "name": "Ritual of Moonlight",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/rituals/moonlight_flower_creation.png",
+  "category": "ars_maleficarum:circle_magic/natural_invocation_rituals",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The flower known as $(l:plants/sunlight_flower)Sunlight Flower$() has proven to be an incredibly curious plant. It turns out that with the help of circle magic, its essence can be transformed, shifting its allegiance from the Sun to the Moon. This results in a new species of purely magical origin - $(l:plants/moonlight_flower)Moonlight Flower$(). $(br2)$(l)Note:$() The ritual must be performed under the open sky with the Moon at its zenith."
+    },
+    {
+      "type": "ars_maleficarum:ritual_circles",
+      "ritual": "ars_maleficarum:rite_of_moonlight",
+      "annotation_image": "ars_maleficarum:textures/books/shadow_grimoire/util_textures/moon.png",
+      "annotation_line1": "Performing the ritual",
+      "annotation_line2": "possible only at night!"
+    }
+  ],
+  "read_by_default": true
+}

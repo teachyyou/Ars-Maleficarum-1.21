@@ -1,0 +1,19 @@
+{
+  "name": "Enchanted Leather",
+  "icon": "ars_maleficarum:wet_enchanted_leather",
+  "category": "ars_maleficarum:extracting_and_brewing/brewing",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This section describes the process of enchanting leather using the brewing cauldron. After $(l:components/enchanted_leather)drying$(), it will find numerous uses, as even wizards need reliable leather boots, and witches desire fashionable pointed hats."
+    },
+    {
+      "type": "ars_maleficarum:brewing_cauldron_recipe",
+      "title": "Infusion",
+      "recipe": "ars_maleficarum:wet_enchanted_leather_in_brewing_cauldron",
+      "text": "With the aid of the cauldron, ordinary leather must be soaked with magic in both a literal and figurative sense."
+    }
+  ],
+  "read_by_default": true
+}

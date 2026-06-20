@@ -1,0 +1,29 @@
+{
+  "name": "Decorative Blocks",
+  "icon": "ars_maleficarum:crystal_ball",
+  "category": "ars_maleficarum:artifacts",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Everyone desires a beautifully furnished abode, and witches are no exception. This section gathers information on several purely decorative items that any practitioner can craft without much effort and use to embellish their dwelling. All items described below can be picked up into inventory by Shift+Right-clicking without destruction."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_maleficarum:crystal_ball",
+      "text": "A beautiful crystal ball on a golden stand will adorn any fireplace mantle or altar. Generally, this ball may reveal astonishing magical properties in the future, so it can only be considered a purely decorative block temporarily."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_maleficarum:chandelier",
+      "text": "A golden chandelier is a splendid light source when tired of torches, lamps, and ordinary candles. After placing it, light it with a flint and steel. When light is no longer needed, it can be extinguished by Shift+Right-clicking."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_maleficarum:skull_on_a_stick",
+      "title": "Skull on a Stick",
+      "text": "What could be more elegant than a skull on a stick? Macabre anatomical pieces are beloved decorations among wizards, especially favored by swamp witches. Display this to unwelcome guests to show them what awaits if they take another step toward your hut."
+    }
+  ],
+  "read_by_default": true
+}

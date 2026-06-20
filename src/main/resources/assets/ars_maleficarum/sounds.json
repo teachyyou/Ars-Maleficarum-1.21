@@ -1,0 +1,137 @@
+{
+  "mushroom_cut": {
+    "subtitle": "sounds.ars_maleficarum.mushroom_cut",
+    "sounds": [
+        "ars_maleficarum:mushroom_cut1"
+    ]
+  },
+  "gluttony_demon_spawn": {
+    "subtitle": "sounds.ars_maleficarum.gluttony_demon_spawn",
+    "sounds": [
+      "ars_maleficarum:gluttony_demon_spawn"
+    ]
+  },
+  "gluttony_demon_died": {
+    "subtitle": "sounds.ars_maleficarum.gluttony_demon_died",
+    "sounds": [
+      "ars_maleficarum:gluttony_demon_died"
+    ]
+  },
+  "gluttony_demon_hurt": {
+    "subtitle": "sounds.ars_maleficarum.gluttony_demon_hurt",
+    "sounds": [
+      "ars_maleficarum:gluttony_demon_hurt0",
+      "ars_maleficarum:gluttony_demon_hurt1",
+      "ars_maleficarum:gluttony_demon_hurt2"
+    ]
+  },
+
+  "mandrake_scream": {
+    "subtitle": "sounds.ars_maleficarum.mandrake_scream",
+    "sounds": [
+      "ars_maleficarum:mandrake_scream1"
+    ]
+  },
+
+  "mandrake_death": {
+    "subtitle": "sounds.ars_maleficarum.mandrake_death",
+    "sounds": [
+      "ars_maleficarum:mandrake_death_sound"
+    ]
+  },
+  "cauldron_add_logs": {
+    "subtitle": "sounds.ars_maleficarum.cauldron_add_logs",
+    "sounds": [
+      "ars_maleficarum:cauldron_add_logs"
+    ]
+  },
+  "chalk_use": {
+    "subtitle": "sounds.ars_maleficarum.chalk_use",
+    "sounds": [
+      "ars_maleficarum:chalk1",
+      "ars_maleficarum:chalk2",
+      "ars_maleficarum:chalk3"
+    ]
+  },
+  "cauldron_boil": {
+    "subtitle": "sounds.ars_maleficarum.cauldron_boil",
+    "sounds": [
+      "ars_maleficarum:cauldron_boil1",
+      "ars_maleficarum:cauldron_boil2",
+      "ars_maleficarum:cauldron_boil3"
+    ]
+  },
+  "mystic_whispering": {
+    "subtitle": "sounds.ars_maleficarum.mystic_whispering",
+    "sounds": [
+      "ars_maleficarum:whispering2",
+      "ars_maleficarum:whispering3"
+    ]
+  },
+  "brush_use": {
+    "subtitle": "sounds.ars_maleficarum.brush_use",
+    "sounds": [
+      "ars_maleficarum:brush1",
+      "ars_maleficarum:brush2",
+      "ars_maleficarum:brush3",
+      "ars_maleficarum:brush4"
+    ]
+  },
+  "mandrake_spawn": {
+    "subtitle": "sounds.ars_maleficarum.mandrake_spawn",
+    "sounds": [
+      "ars_maleficarum:mandrake_spawn"
+
+    ]
+  },
+  "fire_staff_radius_attack": {
+    "subtitle": "sounds.ars_maleficarum.fire_staff_radius_attack",
+    "sounds": [
+      "ars_maleficarum:fire_staff_radius_attack_sound"
+    ]
+  },
+  "gluttony_demon_laugh": {
+    "subtitile": "sounds.ars_maleficarum.gluttony_demon_laugh",
+    "sounds": [
+      "ars_maleficarum:gluttony_demon_laugh0",
+      "ars_maleficarum:gluttony_demon_laugh1",
+      "ars_maleficarum:gluttony_demon_laugh2",
+      "ars_maleficarum:gluttony_demon_laugh3",
+      "ars_maleficarum:gluttony_demon_laugh4"
+    ]
+  },
+  "hermit_witch_attack": {
+    "subtitle": "sounds.ars_maleficarum.hermit_witch_attack",
+    "sounds": [
+      "ars_maleficarum:hermit_witch_attack"
+    ]
+  },
+  "hermit_witch_died": {
+    "subtitle": "sounds.ars_maleficarum.hermit_witch_died",
+    "sounds": [
+      "ars_maleficarum:hermit_witch_died"
+    ]
+  },
+  "hermit_witch_hurt": {
+    "subtitle": "sounds.ars_maleficarum.hermit_witch_hurt",
+    "sounds": [
+      "ars_maleficarum:hermit_witch_hurt"
+    ]
+  },
+  "hermit_witch_ambient": {
+    "subtitle": "sounds.ars_maleficarum.hermit_witch_ambient",
+    "sounds": [
+      "ars_maleficarum:hermit_witch_ambient0",
+      "ars_maleficarum:hermit_witch_ambient1",
+      "ars_maleficarum:hermit_witch_ambient2"
+    ]
+  },
+  "hermit_witch_trade": {
+    "subtitle": "sounds.ars_maleficarum.hermit_witch_trade",
+    "sounds": [
+      "ars_maleficarum:hermit_witch_trade0",
+      "ars_maleficarum:hermit_witch_trade1",
+      "ars_maleficarum:hermit_witch_trade2"
+    ]
+  }
+}

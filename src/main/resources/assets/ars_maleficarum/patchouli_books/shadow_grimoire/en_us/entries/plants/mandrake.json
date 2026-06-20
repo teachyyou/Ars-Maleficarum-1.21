@@ -1,0 +1,41 @@
+{
+  "name": "Mandrake",
+  "icon": "ars_maleficarum:textures/block/mandrake_stage3.png",
+  "category": "ars_maleficarum:plants/other",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Mandrake is one of the most unusual plants a wizard may encounter on their journey. Though cultivated like any other crop, it is truly unique – the magical properties of the Mandrake have made its root one of the most vital ingredients in any practitioner's stock. $(l)$(br2)WARNING: Harvest only at night!$()"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "text": "A fully matured Mandrake, ready for the extraction of its root from the ground.",
+      "multiblock": {
+        "mapping": {
+          "m": "ars_maleficarum:mandrake_crop[age=3]",
+          "d": "minecraft:farmland[moisture=7]"
+        },
+        "pattern": [
+          [ "m" ],
+          [ "d" ],
+          [ "0" ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ars_maleficarum:mandrake_root",
+      "text": "The Mandrake root is one of the most commonly used alchemical ingredients, employed in processes of all kinds, from potion brewing to curse rituals. Some particularly brave herbalists even prepare it for consumption, like potatoes or beets. $(l)The root is alive – beware of its awakening!$()"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_maleficarum:mandrake",
+      "rotate": true,
+      "scale": 1.5,
+      "offset": -0.1,
+      "text": "The Mandrake root, extracted from the ground and, evidently, not too pleased with this circumstance."
+    }
+  ],
+  "read_by_default": true
+}

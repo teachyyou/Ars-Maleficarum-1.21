@@ -1,0 +1,7 @@
+{
+  "name": "Circle Components",
+  "description": "This chapter provides a detailed description of magical circles, methods of their creation, and rules of engagement. All introductory information necessary before conducting rituals is also included here. It is recommended to begin by familiarizing oneself with the general principles and preparing an adequate supply of chalks and sets for drawing circle cores.",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/chalks.png",
+  "parent": "ars_maleficarum:circle_magic",
+  "sortnum": 0
+}

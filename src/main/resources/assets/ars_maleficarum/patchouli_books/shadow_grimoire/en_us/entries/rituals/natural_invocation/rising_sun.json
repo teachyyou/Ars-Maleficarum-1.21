@@ -1,0 +1,21 @@
+{
+  "name": "Rising Sun",
+  "icon": "ars_maleficarum:textures/books/shadow_grimoire/icon/rituals/rising_sun.png",
+  "category": "ars_maleficarum:circle_magic/natural_invocation_rituals",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "One of the most fundamental natural processes is the cycle of day and night. Using circle magic, it has been possible to control this process — this ritual causes the Sun to rise, driving away the night. $(br2)The ritual is useful in situations where sleeping through the night is not possible for some reason."
+    },
+    {
+      "type": "ars_maleficarum:ritual_circles",
+      "ritual": "ars_maleficarum:rising_sun",
+      "text": "$(l)Note:$() The ritual can only be performed at night. Beware of lightning strikes!",
+      "annotation_image": "ars_maleficarum:textures/books/shadow_grimoire/util_textures/moon.png",
+      "annotation_line1": "Performing the ritual",
+      "annotation_line2": "possible only at night!"
+    }
+  ],
+  "read_by_default": true
+}

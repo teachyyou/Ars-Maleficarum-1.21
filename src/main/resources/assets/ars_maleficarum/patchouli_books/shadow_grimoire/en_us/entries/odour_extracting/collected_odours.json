@@ -1,0 +1,116 @@
+{
+  "name": "Obtaining Odours",
+  "icon": "ars_maleficarum:smell_of_home",
+  "category": "ars_maleficarum:extracting_and_brewing/odour_extracting",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In this section are laid forth descriptions of the prime odours, distilled from diverse botanical components. Possessing manifold virtues and signifying varied essences, they find utility across myriad artistry realms — from compounding elixirs and potions to summoning infernal beings. Each recipe accompanies a succinct explication of the hues inherent in every essence."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Petrichor",
+      "recipe": "ars_maleficarum:petrichor_from_dark_oak_sapling",
+      "text": "Petrichor, the scent of dust after rain, is favored by wizards and herbalists. Dark oak adds somber notes of dampness, ideal for this essence."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Smell of Home",
+      "recipe": "ars_maleficarum:smell_of_home_from_oak_sapling",
+      "text": "Oak symbolizes home, comfort, and warm memories. This aroma, often called 'nostalgia,' is used to replenish strength."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Desert Spirit",
+      "recipe": "ars_maleficarum:desert_spirit_from_cactus",
+      "text": "Cactus provides the essence of the desert, representing life among the endless sandy steppes where the Sun mercilessly scorches."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Sweet Dream",
+      "recipe": "ars_maleficarum:sweet_dream_from_sugar_cane",
+      "text": "Sugar cane induces drowsiness and sweet dreams, symbolizing sunset, fatigue, and relaxation."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Soaring Lightness",
+      "recipe": "ars_maleficarum:soaring_lightness_from_azalea",
+      "text": "Azalea, a remarkable plant, provides an essence of upliftment, lightness, and elevation, loved by potion brewers."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Soaring Lightness",
+      "recipe": "ars_maleficarum:soaring_lightness_from_flowering_azalea",
+      "text": "Flowering azalea contains a higher concentration of lightness essence, used in enhancing and accelerating living organisms."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Ring of Morning Dew",
+      "recipe": "ars_maleficarum:ring_of_morning_dew_birch_sapling",
+      "text": "The ring of morning dew, delightful to the eye and ear, is best extracted from birch, symbolizing beauty and joyful awakening."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Wasteland Wind",
+      "anchor": "wasteland_wind",
+      "recipe": "ars_maleficarum:wasteland_wind_from_acacia_sapling",
+      "text": "The dusty, dry wind of the savannas is tied to acacias. Herbalists extract the essence of wasteland wind from their saplings."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Coniferous Oil",
+      "recipe": "ars_maleficarum:coniferous_oil_from_spruce_sapling",
+      "text": "Spruce is a source of magical energy, allowing experienced herbalists to extract coniferous oil for potions and enchantments."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Stink of Swamp",
+      "recipe": "ars_maleficarum:stink_of_swamp_from_mangrove_propagule",
+      "text": "Swamps are centers of natural magical energy. The foul vapors from mangrove shoots are used to capture the spirit of the swamp."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Absolute Order",
+      "recipe": "ars_maleficarum:absolute_order_from_rowan_sapling",
+      "text": "Rowan is a pure source of primal natural magic, symbolizing order amidst chaos. Its energy is used to dispel chaos and direct magic."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Tropical Monsoon",
+      "recipe": "ars_maleficarum:tropical_monsoon_from_jungle_sapling",
+      "text": "The essence of tropical forests, rich in magical energy, symbolizes the power of rain and untamed nature, valued by herbalists."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Cherry Etude",
+      "recipe": "ars_maleficarum:cherry_etude_from_cherry_sapling",
+      "text": "Cherry, embodying harmony and melody, is an excellent source of essence used by Eastern herbalists for creating high-resonance artifacts."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Whiff of Time",
+      "recipe": "ars_maleficarum:whiff_of_time_from_kramer_tree_sapling",
+      "text": "The Kramer Tree, soaked with generations' blood, symbolizes the passage of time, reminding of the relentless march leading to creation."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Tune of Harmony",
+      "recipe": "ars_maleficarum:tune_of_harmony_from_sage_flower",
+      "text": "Sage, filled with the energy of order and harmony, sharpens senses and brings clarity, cherished by herbalists."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Tune of Harmony",
+      "recipe": "ars_maleficarum:tune_of_harmony_from_ground_sage_flowers",
+      "text": "Ground sage is more pliable, increasing the chance of obtaining the desired essence when burned."
+    },
+    {
+      "type": "ars_maleficarum:odour_extracting_recipe",
+      "title": "Scent of Uncertainty",
+      "recipe": "ars_maleficarum:scent_of_uncertainty_from_nameless_tree_sapling",
+      "text": "The Nameless Tree exudes uncertainty and questions. Its unique scent is popular among wizards who dare to play with fate."
+    }
+  ],
+  "read_by_default": true
+}

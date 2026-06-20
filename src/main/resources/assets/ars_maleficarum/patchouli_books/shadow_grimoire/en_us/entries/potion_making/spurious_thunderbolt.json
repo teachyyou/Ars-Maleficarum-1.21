@@ -1,0 +1,19 @@
+{
+  "name": "Spurious Thunderbolt",
+  "icon": "ars_maleficarum:spurious_thunderbolt",
+  "category": "ars_maleficarum:extracting_and_brewing/potion_making",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Spurious Thunderbolt - an elixir that greatly enhances the combat prowess of its imbiber. This potion is an invaluable ally in fierce battles, yet there is a small caveat - the recipe remains incomplete, thus there is a minor side effect: near-total blindness, lasting twice as long as the enhancement."
+    },
+    {
+      "type": "ars_maleficarum:brewing_cauldron_recipe",
+      "title": "Potion Crafting",
+      "recipe": "ars_maleficarum:spurious_thunderbolt_in_brewing_cauldron",
+      "text": "The original recipe of Spurious Thunderbolt - not recommended for archers and battle mages."
+    }
+  ],
+  "read_by_default": true
+}
